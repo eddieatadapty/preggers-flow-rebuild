@@ -1,0 +1,61 @@
+{
+  "app": "Preggers | Pregnancy tracker",
+  "app_store_id": "1363479578",
+  "local_url": "http://localhost:8743/",
+  "live_url": "https://eddieatadapty.github.io/preggers-flow-rebuild/",
+  "published": false,
+  "flows": [
+    {
+      "channel": "Meta",
+      "ad": "3D baby studio video (Library ID 1407341008073127, since 13 Jan 2026)",
+      "headline": "Follow your baby in 3D, week by week",
+      "paywall_opens_on": "Yearly $24.99 ($2.08 a month), on the 3D render with “81 days until you meet”, after their baby in the 3D studio at week 28",
+      "note": "asks “Is this your first baby?”"
+    },
+    {
+      "channel": "Meta",
+      "ad": "Baby AI video (Library ID 1032858852636030, since 5 Jun 2026)",
+      "headline": "Curious who’s in there?",
+      "paywall_opens_on": "Yearly $24.99, under “Woohoo, what an awesome team!”, 4.9 stars and a review, after a first Baby AI glimpse",
+      "note": "asks “Who’s following along with you?”"
+    },
+    {
+      "channel": "Meta",
+      "ad": "“Anxious during pregnancy?” video (Library ID 2293846457841460, since 16 Nov 2026)",
+      "headline": "Awake at 3 a.m. with a question? Your answers are here.",
+      "paywall_opens_on": "Yearly $24.99, under week 28 / 36 / 40 laid out and a worried mom’s review, after the midwives’ article on their worry",
+      "note": "asks “What’s on your mind most this week?”"
+    }
+  ],
+  "prices": {
+    "yearly": "$24.99",
+    "monthly": "$5.99",
+    "trial": "none shown (not public)",
+    "source": "US App Store listing, In-App Purchases (“Preggers Premium - Annual” $24.99, “Preggers Premium - 1 month” $5.99); SE 299/59 kr, NO 299/69 kr"
+  },
+  "today": {
+    "text": "every Meta ad, whatever it promised, opens the same App Store page and the same first launch; the first launch and paywall themselves were not seen (no recording available)",
+    "source": "app_store_listing + meta_ad_library"
+  },
+  "due_date": "asked once for every ad; the prototype uses 5 Mar 2027 = week 28+3, 199 days passed, 81 left on 14 Dec 2026",
+  "asks": [
+    "Is this your first baby?",
+    "Who’s following along with you?",
+    "What’s on your mind most this week?"
+  ],
+  "paywall": {
+    "headline": "Follow your baby in 3D every week until you meet",
+    "uses_answers": true
+  },
+  "rebuild": "each ad opens its own first launch: the ad’s promise first, the due date once, one question, what the ad promised before any price, a paywall that fits the ad; ✕ goes to the app, never a second paywall",
+  "ideas": [
+    {"n": 1, "title": "Open on the promise of the ad they tapped", "screen": "Arrive", "outcome": "CR +10–15%"},
+    {"n": 2, "title": "Give them what the ad promised before any price", "screen": "First win", "outcome": "CR +10–20%"},
+    {"n": 3, "title": "Ask the due date once, count down everywhere", "screen": "Due date", "outcome": "CR +5–10%"},
+    {"n": 4, "title": "Show both plans and the saving", "screen": "Paywall", "outcome": "CR +5–15% · ARPU +10–15%"},
+    {"n": 5, "title": "Put your 4.9 and a mom’s words by the button", "screen": "Paywall", "outcome": "CR +5–10%"}
+  ],
+  "outcome": {"purchases": "+10–20%", "arpu": "+10–15%"},
+  "languages": ["en", "sv", "no"],
+  "gap_ask": "an iPhone screen recording from a fresh install to the paywall, the trial length if any, and which annual SKU the paywall shows ($24.99, $29.99 or $34.99 on the US list)"
+}
